@@ -18,3 +18,7 @@ Smart Lender proposes a web application that predicts an applicant's eligibility
 
 ## Methodology
 The core of Smart Lender's predictive capability lies in the use of machine learning algorithms. These algorithms analyze past data to determine an applicant's eligibility for a loan. This approach aims to streamline the loan application process, reducing the time and resources spent on ineligible applications.
+
+
+
+link: https://github.com/shaikshahil786/Smart-Lender_SmartBridge/tree/main
